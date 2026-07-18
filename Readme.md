@@ -36,117 +36,88 @@ Actualmente lidero proyectos de:
 
 ---
 
-# 🛠 Tecnologías
+# 🛠️ Tech Stack
 
-## AI & Machine Learning
+## 🤖 Artificial Intelligence & Machine Learning
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=python" />
-
-<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Claude_API-orange?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/LangChain-green?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/MCP-red?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Prompt%20Engineering-blue?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/RAG-black?style=for-the-badge"/>
-
+  <img src="https://skillicons.dev/icons?i=python" height="30"/> <b>Python</b><br>
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white"/> <b>OpenAI API</b><br>
+  <img src="https://img.shields.io/badge/Claude_API-D97706?style=flat-square"/> <b>Claude API</b><br>
+  <img src="https://img.shields.io/badge/MCP-2563EB?style=flat-square"/> <b>Model Context Protocol (MCP)</b><br>
+  <img src="https://img.shields.io/badge/LangChain-16A34A?style=flat-square"/> <b>LangChain</b><br>
+  <img src="https://img.shields.io/badge/RAG-111827?style=flat-square"/> <b>Retrieval-Augmented Generation (RAG)</b><br>
+  <img src="https://img.shields.io/badge/Prompt_Engineering-7C3AED?style=flat-square"/> <b>Prompt Engineering</b>
 </p>
 
 ---
 
-## Data
+## 📊 Data Science & Analytics
 
 <p>
-
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge"/>
-
+  <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white"/> <b>Pandas</b><br>
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/> <b>Scikit-Learn</b><br>
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/> <b>TensorFlow</b><br>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/> <b>PyTorch</b><br>
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/> <b>Power BI</b><br>
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square"/> <b>Tableau</b>
 </p>
 
 ---
 
-## Backend
+## ⚙️ Backend
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=java"/>
-
-<img src="https://skillicons.dev/icons?i=spring"/>
-
-<img src="https://skillicons.dev/icons?i=nodejs"/>
-
-<img src="https://skillicons.dev/icons?i=dotnet"/>
-
+  <img src="https://skillicons.dev/icons?i=java" height="30"/> <b>Java</b><br>
+  <img src="https://skillicons.dev/icons?i=spring" height="30"/> <b>Spring Boot</b><br>
+  <img src="https://skillicons.dev/icons?i=nodejs" height="30"/> <b>Node.js</b><br>
+  <img src="https://skillicons.dev/icons?i=dotnet" height="30"/> <b>.NET</b>
 </p>
 
 ---
 
-## Frontend
+## 🎨 Frontend
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=angular"/>
-
-<img src="https://skillicons.dev/icons?i=typescript"/>
-
-<img src="https://skillicons.dev/icons?i=javascript"/>
-
-<img src="https://skillicons.dev/icons?i=html"/>
-
-<img src="https://skillicons.dev/icons?i=css"/>
-
-<img src="https://skillicons.dev/icons?i=bootstrap"/>
-
+  <img src="https://skillicons.dev/icons?i=angular" height="30"/> <b>Angular</b><br>
+  <img src="https://skillicons.dev/icons?i=typescript" height="30"/> <b>TypeScript</b><br>
+  <img src="https://skillicons.dev/icons?i=javascript" height="30"/> <b>JavaScript</b><br>
+  <img src="https://skillicons.dev/icons?i=html" height="30"/> <b>HTML5</b><br>
+  <img src="https://skillicons.dev/icons?i=css" height="30"/> <b>CSS3</b><br>
+  <img src="https://skillicons.dev/icons?i=bootstrap" height="30"/> <b>Bootstrap</b>
 </p>
 
 ---
 
-## Bases de datos
+## 🗄️ Databases
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=mysql"/>
-
-<img src="https://skillicons.dev/icons?i=mongodb"/>
-
-<img src="https://img.shields.io/badge/SQL_Server-red?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge"/>
-
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white"/> <b>SQL Server</b><br>
+  <img src="https://skillicons.dev/icons?i=mysql" height="30"/> <b>MySQL</b><br>
+  <img src="https://skillicons.dev/icons?i=mongodb" height="30"/> <b>MongoDB</b><br>
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white"/> <b>Supabase</b>
 </p>
 
 ---
 
-## DevOps
+## 🤖 Automation
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=docker"/>
-
-<img src="https://skillicons.dev/icons?i=git"/>
-
-<img src="https://skillicons.dev/icons?i=github"/>
-
-<img src="https://skillicons.dev/icons?i=azure"/>
-
+  🤖 <b>Automation Anywhere</b><br>
+  🔷 <b>Blue Prism</b><br>
+  ⚡ <b>Power Automate</b>
 </p>
 
 ---
+
+## ☁️ Cloud & DevOps
+
+<p>
+  <img src="https://skillicons.dev/icons?i=azure" height="30"/> <b>Microsoft Azure</b><br>
+  <img src="https://skillicons.dev/icons?i=docker" height="30"/> <b>Docker</b><br>
+  <img src="https://skillicons.dev/icons?i=git" height="30"/> <b>Git</b><br>
+  <img src="https://skillicons.dev/icons?i=github" height="30"/> <b>GitHub</b>
+</p>
 
 # 💼 Experiencia
 
